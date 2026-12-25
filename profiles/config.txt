@@ -8,7 +8,7 @@ kernel=vmlinuz-linux-uconsole-cm4-git
 initramfs initramfs-linux-uconsole-cm4-git.img followkernel
 
 # ClockworkPi uConsole CM4 hardware overlay
-dtoverlay=clockworkpi-uconsole
+dtoverlay=clockworkpi-uconsole-cm4
 
 # Pi 4 / CM4 KMS display driver
 dtoverlay=vc4-kms-v3d-pi4,cma-384
